@@ -1,1 +1,16 @@
-TODO
+In Progress
+
+### Preparation phase
+
+- Enable modules - todo
+- Set configuration - todo
+- Add content - todo
+
+### 2) Enable new Syncer and add to cron.d
+
+* `drush en openy_daxko_gxp_syncer` - enable new syncer
+* `drush yn-sync:en openy_daxko_gxp_syncer.qsyncer` - eneable new syncer with queue support
+* `drush yn-sync:en openy_daxko_gxp_syncer.cleaner_all` - enable cleaner for new syncer
+* `drush -vv yn-sync openy_daxko_gxp_syncer.qsyncer` - run every 30 minutes with cron.d
+* `drush -vv queue-run openy_daxko_gxp --time-limit 60` - run every 3 minutes with cron.d
+* `drush queue:list` - to get current count of batch items
