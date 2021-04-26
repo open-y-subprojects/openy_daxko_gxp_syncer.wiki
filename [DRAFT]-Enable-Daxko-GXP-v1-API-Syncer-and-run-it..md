@@ -15,6 +15,21 @@ Create a mapping between Branch node and Groupex Location ID
 Save it
 
 - Set configuration - todo
+
+Create Program node with title "Health and Fitness" ( could be any title you need )
+Create Program subcategory node with Title "Group Excercise Classes" ( could be any title ) with reference to Program "Health and Fitness", created above.
+Save node ID for use in below forms
+Visit /admin/config/system/openy-daxko-gxp-syncer
+Fill in 
+- Daxko client id
+- Daxko passwd/secret/token
+- Reference to Program Subcategory
+
+Visit /admin/openy/integrations/groupex-pro/gxp
+Fill in
+- Reference to Program Subcategory
+( other fields if you need support for previous syncer )
+
 - Add content - todo
 
 ### 2) Enable new Syncer and add to cron.d
