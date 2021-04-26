@@ -1,6 +1,6 @@
 # Preparation phase
 
-## Enable modules -
+## Enable modules
 
 ```
 drush en openy_daxko_gxp_syncer
@@ -8,24 +8,38 @@ drush en openy_mappings_feature
 ```
 
 ## Create location mapping
+
+You should get Location ID from Group Ex Admin UI
+![image](https://user-images.githubusercontent.com/563412/116075278-6e8fed80-a69b-11eb-8e73-3adc8926ba63.png)
+
 Go to /admin/openy/settings/mappings/mapping/add
 Create a mapping between Branch node and Groupex Location ID
+![image](https://user-images.githubusercontent.com/563412/116075403-92ebca00-a69b-11eb-8177-ac7b8f95725a.png)
+
 Save it
 
 ## Set configuration
 
-Create Program node with the title "Health and Fitness" ( could be any title you need )
+Create a Program node with the title "Health and Fitness" ( could be any title you need )
 Create Program subcategory node with Title "Group Excercise Classes" ( could be any title ) with reference to Program "Health and Fitness", created above.
+Example 
+![image](https://user-images.githubusercontent.com/563412/116075486-ae56d500-a69b-11eb-90f2-32fd94cba310.png)
+
 Save node ID for use in below forms
 Visit /admin/config/system/openy-daxko-gxp-syncer
 Fill in 
 - Daxko client id
 - Daxko passwd/secret/token
 - Reference to Program Subcategory
+Should be like this
+![image](https://user-images.githubusercontent.com/563412/116075550-c29ad200-a69b-11eb-89e5-110ff2f119a5.png)
+
 
 Visit /admin/openy/integrations/groupex-pro/gxp
 Fill in
 - Reference to Program Subcategory
+![image](https://user-images.githubusercontent.com/563412/116075616-d5ada200-a69b-11eb-8ac4-8201eb119445.png)
+
 ( other fields if you need support for previous syncer )
 
 Allow Schedules APP to work with unpublished Sessions
