@@ -30,6 +30,14 @@ Fill in
 - Reference to Program Subcategory
 ( other fields if you need support for previous syncer )
 
+Allow Schedules APP to work with unpublished Sessions
+Run 2 commands
+
+```sh
+drush cset -y openy_session_instance.settings allow_unpublished_references 1
+drush cset -y openy_repeat.settings allow_unpublished_references 1
+```
+
 - Add content - todo
 
 ### 2) Enable new Syncer and add to cron.d
