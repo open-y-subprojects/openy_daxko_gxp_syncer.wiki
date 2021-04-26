@@ -38,6 +38,8 @@ drush cset -y openy_session_instance.settings allow_unpublished_references 1
 drush cset -y openy_repeat.settings allow_unpublished_references 1
 ```
 
+    If you need to have published nodes in your system, comment out  [line of code](https://github.com/open-y-subprojects/openy_daxko_gxp_syncer/blob/main/src/syncer/SessionManager.php#L248).
+
 - Add content - todo
 
 ### 2) Enable new Syncer and add to cron.d
