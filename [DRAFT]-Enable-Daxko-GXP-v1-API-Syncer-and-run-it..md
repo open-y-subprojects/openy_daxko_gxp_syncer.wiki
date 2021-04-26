@@ -9,6 +9,11 @@ drush en openy_daxko_gxp_syncer
 drush en openy_mappings_feature
 ```
 
+- Create location mapping
+Go to /admin/openy/settings/mappings/mapping/add
+Create a mapping between Branch node and Groupex Location ID
+Save it
+
 - Set configuration - todo
 - Add content - todo
 
