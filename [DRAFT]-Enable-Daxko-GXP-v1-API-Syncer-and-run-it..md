@@ -118,3 +118,20 @@ You should see a list of queues like
 
 Where `openy_daxko_gxp` shows remaining items to be synced.
 When Syncer has a lot of items in the queue it'll automatically split it into chunks in order to proceed with excess items next run.
+
+# Create Landing Page with Repeat Schedules components
+
+![image](https://user-images.githubusercontent.com/563412/116075972-4e146300-a69c-11eb-9bbf-06969bf2bce4.png)
+
+After saving you should see Schedules with different attributes, like "Available Spots"
+![image](https://user-images.githubusercontent.com/563412/116076253-aa778280-a69c-11eb-927b-5fa0348cc4b5.png)
+
+When registration is disabled - Register button disappeared
+
+![image](https://user-images.githubusercontent.com/563412/116076392-d72b9a00-a69c-11eb-8ee7-437a00f3ee24.png)
+
+When registration disabled and waitlist enabled, you should see "Waitlist only" button
+
+![image](https://user-images.githubusercontent.com/563412/116076603-1ce86280-a69d-11eb-8af5-b624632d979d.png)
+
+
