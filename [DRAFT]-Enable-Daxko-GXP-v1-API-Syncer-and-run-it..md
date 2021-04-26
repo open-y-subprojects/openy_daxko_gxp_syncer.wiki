@@ -1,22 +1,20 @@
-In Progress
+# Preparation phase
 
-### Preparation phase
-
-- Enable modules - todo
+## Enable modules -
 
 ```
 drush en openy_daxko_gxp_syncer
 drush en openy_mappings_feature
 ```
 
-- Create location mapping
+## Create location mapping
 Go to /admin/openy/settings/mappings/mapping/add
 Create a mapping between Branch node and Groupex Location ID
 Save it
 
-- Set configuration - todo
+## Set configuration
 
-Create Program node with title "Health and Fitness" ( could be any title you need )
+Create Program node with the title "Health and Fitness" ( could be any title you need )
 Create Program subcategory node with Title "Group Excercise Classes" ( could be any title ) with reference to Program "Health and Fitness", created above.
 Save node ID for use in below forms
 Visit /admin/config/system/openy-daxko-gxp-syncer
@@ -40,9 +38,9 @@ drush cset -y openy_repeat.settings allow_unpublished_references 1
 
 **If you need to have published nodes in your system, comment out  [line of code](https://github.com/open-y-subprojects/openy_daxko_gxp_syncer/blob/main/src/syncer/SessionManager.php#L248).**
 
-- Add content - todo
+# Sync content
 
-### 2) Enable new Syncer and add to cron.d
+## Enable new Syncer and add to cron.d/crontab
 
 * `drush en openy_daxko_gxp_syncer` - enable new syncer
 * `drush -vv yn-sync:en openy_daxko_gxp_syncer.qsyncer` - eneable new syncer with queue support
@@ -64,7 +62,7 @@ You should see messages like below
 ```
 
 * `drush -vv queue-run openy_daxko_gxp --time-limit 60` - run every 3 minutes with cron.d
-You should see a progress, ending with 
+You should see progress, ending with 
 
 ```
 ...
@@ -83,7 +81,6 @@ You should see a progress, ending with
  [debug] [GXP_DAXKO_QUEUE] Created session 932|Defend Together with Daxko id 11915717051021. [26.38 sec, 70.16 MB]
  [success] Processed 297 items from the openy_daxko_gxp queue in 25.85 sec. [26.38 sec, 70.16 MB]
 ```
-
 
 * `drush -vv queue:list` - to get current count of batch items
 
@@ -105,5 +102,5 @@ You should see a list of queues like
  ------------------------------------------ ------- --------------------------------- 
 ```
 
-Where openy_daxko_gxp shows remaining items to be synced.
-When Syncer has a lot of items in queue it'll automatically split it to chunks in order to proceed excess items next run.
+Where `openy_daxko_gxp` shows remaining items to be synced.
+When Syncer has a lot of items in the queue it'll automatically split it into chunks in order to proceed with excess items next run.
