@@ -3,6 +3,12 @@ In Progress
 ### Preparation phase
 
 - Enable modules - todo
+
+```
+drush en openy_daxko_gxp_syncer
+drush en openy_mappings_feature
+```
+
 - Set configuration - todo
 - Add content - todo
 
