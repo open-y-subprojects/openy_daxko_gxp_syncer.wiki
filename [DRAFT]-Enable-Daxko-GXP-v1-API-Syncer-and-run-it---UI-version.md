@@ -2,7 +2,7 @@
 
 ## Enable modules
 
-Visit `/admin/modules` and enable 
+Visit `/admin/modules` and enable 2 modules
 
 - openy_daxko_gxp_syncer
 - openy_mappings_feature
