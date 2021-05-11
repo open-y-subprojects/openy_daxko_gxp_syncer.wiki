@@ -52,12 +52,20 @@ Fill in
 
 ### Allow Schedules APP to work with unpublished Sessions
 
-Run 2 commands
+Change 2 configs
 
-```sh
-drush cset -y openy_session_instance.settings allow_unpublished_references 1
-drush cset -y openy_repeat.settings allow_unpublished_references 1
-```
+- openy_session_instance 
+![image](https://user-images.githubusercontent.com/563412/117775094-d40adf00-b242-11eb-84c0-912152043e82.png)
+
+You need to import this config back to a site with allow_unpublished_references set to 1
+![image](https://user-images.githubusercontent.com/563412/117775548-48de1900-b243-11eb-9b4b-186534f5d78a.png)
+
+- openy_repeat.settings
+![image](https://user-images.githubusercontent.com/563412/117775838-8fcc0e80-b243-11eb-8405-970878fc12fa.png)
+
+You need to import this config back to a site with allow_unpublished_references set to 1
+![image](https://user-images.githubusercontent.com/563412/117776074-cefa5f80-b243-11eb-8a84-ec12e2324f47.png)
+
 
 **If you need to have published nodes in your system, comment out  [line of code](https://github.com/open-y-subprojects/openy_daxko_gxp_syncer/blob/main/src/syncer/SessionManager.php#L248).**
 
@@ -65,7 +73,9 @@ drush cset -y openy_repeat.settings allow_unpublished_references 1
 
 ## Enable new Syncer and add to cron.d/crontab
 
-* `drush en openy_daxko_gxp_syncer` - enable new syncer
+Visit /admin/modules and enable module
+- openy_daxko_gxp_syncer
+
 * `drush -vv yn-sync:en openy_daxko_gxp_syncer.qsyncer` - eneable new syncer with queue support
 you should see ``` [info] Syncer openy_daxko_gxp_syncer.qsyncer activated. ``` message
 * `drush -vv yn-sync:en openy_daxko_gxp_syncer.cleaner_all` - enable cleaner for new syncer
