@@ -81,7 +81,7 @@ Visit YMCA Sync settings `/admin/config/system/ymca-sync` and enable 2 Syncers
 - `openy_daxko_gxp_syncer.cleaner_all`
 ![image](https://user-images.githubusercontent.com/563412/117776551-6069d180-b244-11eb-8c0f-5956ca571b1b.png)
 
-TODO: Figure out how to run syncers from UI
+TODO: Figure out how to run syncers from UI for QA purposes
 
 * `drush -vv yn-sync openy_daxko_gxp_syncer.qsyncer` - run every 30 minutes with cron.d
 You should see messages like below
