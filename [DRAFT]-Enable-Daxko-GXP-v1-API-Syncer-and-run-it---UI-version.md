@@ -2,10 +2,14 @@
 
 ## Enable modules
 
-```
-drush en openy_daxko_gxp_syncer
-drush en openy_mappings_feature
-```
+Visit `/admin/modules` and enable 
+
+- openy_daxko_gxp_syncer
+- openy_mappings_feature
+
+![image](https://user-images.githubusercontent.com/563412/117774343-0cf68400-b242-11eb-9991-73444487c34b.png)
+
+
 
 ## Create location mapping
 
@@ -44,7 +48,7 @@ Fill in
 - Reference to Program Subcategory
 ![image](https://user-images.githubusercontent.com/563412/116075616-d5ada200-a69b-11eb-8ac4-8201eb119445.png)
 
-( other fields if you need support for previous syncer )
+( other fields if you need support for the previous syncer )
 
 ### Allow Schedules APP to work with unpublished Sessions
 
